@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base Styles ── */
+body {
+  @apply bg-slate-800 text-slate-100 font-sans antialiased;
+  margin: 0;
+}
+
+/* ── Improved text contrast ── */
+.text-muted {
+  @apply text-slate-400;
+}
+
+/* ── Card styling with better contrast ── */
+.card {
+  @apply bg-slate-700 border border-slate-600 shadow-lg;
+}
+
+/* ── Feature cards with dark backgrounds ── */
+.feature-card {
+  @apply bg-gradient-to-br from-emerald-700 to-emerald-800 text-white;
+}
+.feature-card p {
+  @apply text-emerald-100;
+}
+
+/* ── Info boxes with proper contrast ── */
+.info-box {
+  @apply bg-emerald-900/50 border border-emerald-700 text-emerald-200;
+}
+.info-box-warning {
+  @apply bg-amber-900/50 border border-amber-700 text-amber-200;
+}
+
+/* ── Scrollbar styling ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-emerald-300 rounded-full;
+}
+
+/* ── Islamic geometric pattern overlay (subtle) ── */
+.pattern-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23065f46' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ── Gold gradient accent ── */
+.gold-gradient {
+  background: linear-gradient(135deg, #D4A843 0%, #F5E6C8 50%, #D4A843 100%);
+}
+
+/* ── Sidebar active link ── */
+.sidebar-link {
+  @apply flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200;
+}
+.sidebar-link:hover {
+  @apply bg-emerald-700/50 text-white;
+}
+.sidebar-link.active {
+  @apply bg-white/15 text-white shadow-lg backdrop-blur-sm;
+}
